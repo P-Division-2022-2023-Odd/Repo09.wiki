@@ -9,7 +9,7 @@
 |4|How much weight can it carry?|150gm|Constraint|
 |5|What will be the weight of the bot?|2kg|Constraint|
 |6|What will be the material used?|Metal,foam board ,fibres,wires,motor,etc|Constraint|
-|7|How the instruction will be given?|Function|
+|7|How the instruction will be given?|Bluetooth, Wifi|Function|
 |8|What will be the dimensions?|Bluetooth, Wifi|Constraint|
 |9|Time of usage|3 hours|Cosntraint|
 |10|Should the machine be automatic or manual?|Semi-automatic|Objective|
