@@ -16,3 +16,6 @@
 |11|Range within which we can operate the machine|5 meters|Objective|
 |12|Should the machine be fixed or portable?|Portable|Constraint|
 |13|What other features are expected?|It should be able to detect the obstacle, safely carry the objects,it should be user friendly|Function|
+
+
+##BASIC SURVEY AND  
