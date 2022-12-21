@@ -3,11 +3,11 @@
 ## OBJECTIVES
 |Objectives| Weights|
 |------------------|-------|
-|Safety| |
-|Ease of use| |
-|Portability| |
-|Use of standard parts| |
-|Cost| |
+|Safety| |5|
+|Ease of use| |3|
+|Portability| |2|
+|Use of standard parts| |3|
+|Cost| |3|
 
 
 ## PUGH CHART
