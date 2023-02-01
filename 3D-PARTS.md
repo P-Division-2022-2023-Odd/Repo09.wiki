@@ -8,5 +8,9 @@
 **LEAD SCREW**
 ![Screenshot_20230121_213916](https://user-images.githubusercontent.com/119474132/213876717-38a9918f-1062-4175-9188-4eaafcc74cff.png)
 
+**PUSHING PLATE**
+![Screenshot_20230121_214218](https://user-images.githubusercontent.com/119474132/213876477-0f381b39-4421-40d0-97d9-e421071cff02.png)
+
+
 
 
