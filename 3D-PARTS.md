@@ -5,5 +5,8 @@
 **BOLT**
 ![Screenshot_20230121_213929](https://user-images.githubusercontent.com/119474132/213876267-5adcaaeb-d277-4a39-832b-99d97de3f8a8.png)
 
+**LEAD SCREW**
+![Screenshot_20230121_213916](https://user-images.githubusercontent.com/119474132/213876717-38a9918f-1062-4175-9188-4eaafcc74cff.png)
+
 
 
