@@ -27,4 +27,5 @@
 ![Screenshot_20230121_213547](https://user-images.githubusercontent.com/119474132/215943818-f143e6f3-1542-4f2d-a011-01123ca6bf48.png)
 **ASSEMBLY 1**
 ![Screenshot_20230121_220540](https://user-images.githubusercontent.com/119474132/215944110-2955d047-eecc-44b6-a61d-96a8177e8c9b.png)
-
+**ASSEMBLY 2**
+![WhatsApp Image 2023-02-01 at 09 30 41](https://user-images.githubusercontent.com/119474132/215944357-796cbaa7-2449-41a3-9dab-a66668e88bc6.jpg)
