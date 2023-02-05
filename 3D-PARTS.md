@@ -21,6 +21,10 @@
 **ROLLER**
 ![ROLLER](https://user-images.githubusercontent.com/119428025/215943628-6cec1d42-dadd-4b51-aa40-1cc02cd3cce4.jpeg)
 
+**CONVEYOR**
+![CON](https://user-images.githubusercontent.com/119432186/216832522-76986d3a-49b4-4510-91fa-16bc36f8a7a1.png)
+
+
 **SUPPORTING GUIDE**
 ![Screenshot_20230121_213859](https://user-images.githubusercontent.com/119474132/213876683-63b11653-6a9b-4cd2-83f5-cf5c6c574ce1.png)
 **UPPER PART**
