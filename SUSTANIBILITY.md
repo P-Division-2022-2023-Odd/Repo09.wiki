@@ -1,2 +1,9 @@
 |CONSUMABLES|SPECIFICATION AS PER BOM|QTY|TOTAL|UNIT EMBOIDED ENERGY|TOTAL EMBOIDED ENERGY|
 |---------|-----------|------------|----------|----------|------------|
+||||||MJ|
+|ACRYLIC SHEET|
+|FOAM SHEET|
+|NUTS AND BOLTS|
+|L-CLAMP|
+
+
