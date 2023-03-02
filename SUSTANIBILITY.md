@@ -1,3 +1,2 @@
-|LENGTH(m)|WIDTH(m)|THICKNESS(m)|VOLUME(m^3)|WEIGHT(kg)||VOLUME(m^3)|WEIGHT(kg)|MJ/m^3|MJ/kg|MJ|
-|---------|---------|---------|--------------|-------------|-------------|-------------|---------------|--------|--------|
-|1|
+|CONSUMABLES|SPECIFICATION AS PER BOM|QTY|TOTAL|UNIT EMBOIDED ENERGY|TOTAL EMBOIDED ENERGY|
+|---------|-----------|------------|----------|----------|------------|
